@@ -1,0 +1,150 @@
+\documentclass[9pt, oneside]{article}   	% use "amsart" instead of "article" for AMSLaTeX format
+\usepackage[margin=2.5cm]{geometry}                		% See geometry.pdf to learn the layout options. There are lots.
+\geometry{letterpaper}                   		% ... or a4paper or a5paper or ... 
+%\geometry{landscape}                		% Activate for rotated page geometry
+%\usepackage[parfill]{parskip}    		% Activate to begin paragraphs with an empty line\usepackage{graphicx}				% Use pdf, png, jpg, or eps§ with pdflatex; use eps in DVI mode
+								% TeX will automatically convert eps --> pdf in pdflatex
+								
+%\usepackage{{Gratzer-Color-Scheme}	% Active to color theorems red and lemmas blue
+	
+\usepackage{amssymb}
+\usepackage{multirow}
+\usepackage{float}
+\usepackage[affil-it]{authblk}
+\usepackage{setspace}
+\usepackage{manyfoot}
+%\DeclareNewFootnote{R}[roman]
+\setcounter{table}{0} 
+\renewcommand{\thetable}{S\arabic{table}}
+%SetFonts
+
+%SetFonts
+\usepackage{array}
+\renewcommand*{\arraystretch}{1.1}
+\setlength{\extrarowheight}{2pt}
+
+% Multi-line left-aligned text with manual line breaks.
+% The base line is in centre.
+\newcommand*{\mline}[1]{%
+\begingroup
+    \renewcommand*{\arraystretch}{1.1}%
+   \begin{tabular}[c]{@{}>{\raggedright\arraybackslash}p{2cm}@{}}#1\end{tabular}%
+  \endgroup
+}
+
+\makeatletter
+\setlength{\@fptop}{0pt}
+\makeatother
+
+
+\title{ Supplementary material for\\ ``Differentiation of bacteria and protist strains using white noise analysis on cysteine-forming trinucleotide distribution''}
+\author{Gibson T. Maglasang$^{1,2}$\thanks{corresponding author: maglasangg@cnu.edu.ph} \ and Christopher C. Bernido$^3$}
+\affil{$^1$ Physics Department, University of San Carlos, Talamban, Cebu City 6000, Philippines}
+\affil{$^2$Department of Chemistry and Physics, Cebu Normal University, Cebu City 6000, Philippines}
+\affil{$^3$Research Center for Theoretical Physics, Central Visayan Institute Foundation, Jagna, Bohol 6308, Philippines}
+\date{}							% Activate to display a given date or no date
+
+
+
+\begin{document}
+\maketitle
+%\section{}
+%\subsection{}
+
+\begin{table}[h!]
+\centering
+\caption{NCBI accessions for all genomes analyzed. For each bacterial strain we list the BioProject, accession/assembly, genome size, TGT/TGC occurrences, and \% of TGT/TGC occurrences}
+\begin{tabular}{l l l l l l l}
+\hline
+Taxon &Strain	&BioProject	&Accession/Assembly	&\mline{Genome size (Mbp)} &\mline{TGT/TGC occurences}	&\mline{\% of TGT/TGC occurrences over genome size}\\
+\hline
+\multirow{4}{*}{\it E. coli}	&IH5		&PRJNA224116	&NZ\_CP168269.1 &4.9 & 161433 &3.3\\
+	&K12	&PRJNA224116	&NZ\_CP132594.1	&4.7 &153879 &3.3\\
+ 	&C31	&PRJNA224116	&NZ\_CP102061.1	&5.1 &171225 &3.4\\
+	&MB51	&PRJNA224116	&NZ\_CP073946.1	&4.8 &160146 &3.3\\
+\hline
+\multirow{4}{*}{\it B. subtilis}		&PS832	&PRJNA268543	&CP010053.1		&4.2 &137500 &3.3\\
+		&O4		&PRJNA224116	&NZ\_CP112873.1	&4.2 &137506 &3.3\\
+	&UD1022	&PRJNA284309	&CP011534.1		&4.0 &131481 &3.3\\
+		&SZMC 6179J	&PRJNA316530	&CP015004.1	&4.2 &136812 &3.3\\
+\hline
+\multirow{4}{*}{\it S. aureus}	&MRSA252	&PRJNA265	&BX571856.1	&2.9 &94039 &3.2\\
+ 	&JP080		&PRJDB5203	&AP017922.1	&2.7 &88793 &3.3\\
+	&EDCC5464	&PRJNA224116	&NZ\_CP022291.1	&2.8 &89091 &3.2\\
+	&JKD6004-DR	&PRJNA224116	&NZ\_CP040625.1	&2.9 &94830 &3.3\\
+\hline
+\multirow{4}{*}{\it E. faecalis}		&EGM183		&PRJNA224116	&NZ\_CP050491.1	&2.7 &81199 &3.0\\
+		&L15			&PRJNA224116	&NZ\_CP042213.2	&2.9 &86012 &3.0\\
+		&L9			&PRJNA224116	&NZ\_CP018004.2	&2.7 &81178 &3.0\\
+		&N775\_PC7	&PRJNA224116	&NZ\_CP102120.1	&2.9 &86270 &3.0\\
+\hline
+\end{tabular}
+\end{table}
+
+
+\begin{table}[tp!]
+\centering
+\caption{NCBI accessions for all genomes analyzed. For each protist strain we list the BioProject, accession/assembly, genome size, TGT/TGC occurrences, and \% of TGT/TGC occurences}
+\begin{tabular}{l l l l l l l}
+\hline
+Taxon &Strain	&BioProject	&Accession/Assembly	&\mline{Genome size (Mbp)} &\mline{TGT/TGC occurrences}	&\mline{\% of TGT/TGC occurrences over genome size}\\
+\hline
+\multirow{4}{*}{\it P. falciparum}	&3D7	&PRJNA13173		&GCA\_000002765.3	&23.3 &521883 &2.2\\
+	&KH1	&PRJEB8808	&GCA\_900632025.1	&23.2 &518352 &2.2\\
+	&KH2	&PRJEB8808	&GCA\_900632015.1	&23.1 &513205 &2.2\\
+	&GB4	&PRJEB8808	&GCA\_900632035.1	&23.4 &524700 &2.2\\
+\hline
+\multirow{2}{*}{\it P. c. chabaudi}	&AJ	&PRJEB11993	&GCA\_900095555.1	&18.8 &516403 &2.7\\
+	&CB	&PRJEB11993	&GCA\_900095605.1	&18.9 &518792 &2.7\\
+\multirow{2}{*}{\it P. c. adami}	&DK	&PRJEB11993	&GCA\_900095565.1	&19.4 &530526 &2.7\\
+	&DS	&PRJEB11993	&GCA\_900095625.1	&19.6 &535648 &2.7\\
+\hline
+\multirow{4}{*}{\it P. berghei}	&ANKA	&PRJEB5710	&GCA\_900002375.2	&18.7 &493170 &2.6\\
+	&K173	&PRJEB11993	&GCA\_900044335.1	&18.8 &493376 &2.6\\
+	&SP11 RLL	&PRJEB11993	&GCA\_900095585.1&18.3 &481184 &2.6\\	
+	&NK65 ny	&PRJEB11993	&GCA\_900095545.1	&18.4 &484458 &2.6\\
+\hline
+\multirow{4}{*}{\it T. gondii}	&ME49	&PRJNA28893	&GCA\_000006565.2	&65.6 &2482043 &3.8\\
+	&CTG	&PRJNA638608	&GCA\_016808245.1	&64.5 &2456584 &3.8\\
+	&RH88	&PRJNA638608	&GCA\_019455545.1	&64.9 &2468305 &3.8\\
+	&KU80	&PRJNA597814	&GCA\_033216535.1	&65.3 &2483272 &3.8\\
+\hline
+\end{tabular}
+\end{table}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\end{document}  
